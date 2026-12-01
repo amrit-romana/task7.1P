@@ -47,6 +47,8 @@ export default async function AdminDashboard() {
     { label: "Manage Courses", desc: "Update training course details and dates", href: "/admin/courses" },
     { label: "Manage Products", desc: "Update product categories and images", href: "/admin/products" },
     { label: "Portfolio", desc: "Manage projects and surface finishes", href: "/admin/portfolio" },
+    { label: "About Page", desc: "Edit about text, team and photos", href: "/admin/about" },
+    { label: "Services Page", desc: "Edit services page text and copy", href: "/admin/services" },
     { label: "Navbar Links", desc: "Change navigation menu items", href: "/admin/links" },
     { label: "Testimonials", desc: "Update client quotes and names", href: "/admin/testimonials" },
     { label: "Footer Settings", desc: "Update contact info and social links", href: "/admin/footer" },
